@@ -5,7 +5,9 @@ export const Dataprovider=({children})=>{
     const [issearch,setsearch]=useState(false);
     const [isring,setIsring]=useState(false);
     const [isheart,setIheart]=useState(false);
-    const  [iscart,setIcart]=useState(false);
+    const [iscart,setIcart]=useState(false);
+    const [login,setLogin]=useState(false);
+    const [isAuth, setIsAuth] = useState(false);
     
     const toggle=()=>{
         setIopen(!isopen);
@@ -22,13 +24,15 @@ export const Dataprovider=({children})=>{
     const showcart=()=>{
       setIcart(!iscart);
     }
-    const [isAuth, setIsAuth] = useState(false);
+    const togglelogin=()=>{
+      setLogin(!login);
+    } 
   const toggleAuth = () => setIsAuth(!isAuth);
 
   return (
     <div>
       
-      <Datacontext.Provider value={{toggle,isopen,issearch,toggles,setsearch,change,isring,isheart,heart,iscart,showcart,isAuth,toggleAuth}}>
+      <Datacontext.Provider value={{toggle,isopen,issearch,toggles,setsearch,change,isring,isheart,heart,iscart,showcart,isAuth,toggleAuth,login,togglelogin}}>
         {children}
       </Datacontext.Provider>
     </div>

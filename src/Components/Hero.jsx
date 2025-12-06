@@ -2,6 +2,7 @@ import React, { useContext } from 'react';
 import { HiMenu } from 'react-icons/hi';
 import { Datacontext } from '../Context/Datacontext';
 import Navbar from './Navbar';
+// import MenuPanel from './MenuPanel';
 import MenuPanel from './MenuPanel';
 import SearchPanel from './SearchPanel';
 import NotificationPanel from './NotificationPanel';

@@ -6,7 +6,8 @@ function SearchPanel() {
   const { issearch, toggles } = useContext(Datacontext);
 
   return (
-    <div className={`bg-white shadow-lg absolute w-full transition-transform duration-500 h-auto
+    <div className='relative'>
+      <div className={`bg-white shadow-lg absolute z-50  w-full transition-transform duration-500 h-auto
       ${issearch ? "translate-y-0" : "-translate-y-full"}`}>
       <div onClick={toggles}>
         <IoCloseOutline className="text-3xl right-5 mt-4 absolute cursor-pointer" />
@@ -17,6 +18,7 @@ function SearchPanel() {
           </div>
         </div>
       </div>
+    </div>
     </div>
   );
 }
