@@ -6,7 +6,7 @@ function CartPanel() {
   const { iscart, showcart, heart } = useContext(Datacontext);
 
   return (
-      <div className={`top-0 absolute bg-gray-400 h-[800px] p-4  w-800px z-50 transition-transform duration-500 
+      <div className={`fixed top-0 absolute bg-gray-400 h-[800px] p-4  w-800px z-50 transition-transform duration-500 
       ${iscart ? "translate-x-0" : "translate-x-full"}`}>
         <div className="p-5 flex justify-end border-b border-gray-200">
         
